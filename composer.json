@@ -1,0 +1,45 @@
+{
+  "name": "kladero/veratag-grav-plugin",
+  "description": "Synchronize vera[tag] disclosure data in Grav and deliver language-aware AI content disclosures to website visitors.",
+  "type": "grav-plugin",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "grav",
+    "grav-plugin",
+    "veratag",
+    "kladero",
+    "disclosure",
+    "transparency",
+    "content-labeling"
+  ],
+  "homepage": "https://vera-tag.com",
+  "authors": [
+    {
+      "name": "Kladero GmbH",
+      "homepage": "https://kladero.com",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/kladero/veratag-grav-plugin/issues",
+    "source": "https://github.com/kladero/veratag-grav-plugin"
+  },
+  "require": {
+    "php": ">=8.4.0 <8.5.0",
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-pdo": "*",
+    "ext-pdo_sqlite": "*",
+    "ext-sodium": "*",
+    "getgrav/grav": "2.2.35",
+    "composer/installers": "^2.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "VeraTag\\Grav\\": "src/php/"
+    }
+  },
+  "extra": {
+    "installer-name": "veratag"
+  }
+}

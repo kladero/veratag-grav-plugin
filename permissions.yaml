@@ -1,0 +1,7 @@
+actions:
+  api.veratag:
+    label: vera[tag]
+    type: access
+    actions:
+      manage:
+        label: Manage vera[tag]
